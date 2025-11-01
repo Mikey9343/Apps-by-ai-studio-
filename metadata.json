@@ -1,0 +1,5 @@
+{
+  "name": "Mathematical Assistant",
+  "description": "An advanced mathematical assistant that translates natural language requests into structured function calls for a secure external calculation engine.",
+  "requestFramePermissions": []
+}
